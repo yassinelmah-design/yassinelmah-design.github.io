@@ -78,4 +78,4 @@ footer .wrap{border-top:1px solid var(--rule);padding-top:1.25rem}
 .nw .t{font-style:italic;color:var(--accent);font-variant-numeric:tabular-nums}
 .nw h3{margin:0;font-size:1.12rem;line-height:1.25;font-weight:400}
 .nw .src{margin:.15rem 0 0;font-size:.85rem;font-style:italic;color:var(--muted)}
-body::before{content:'';position:fixed;top:-8vmin;right:-18vmin;width:min(105vmin,760px);aspect-ratio:1;background:var(--accent);-webkit-mask:url(/globe.svg) center/contain no-repeat;mask:url(/globe.svg) center/contain no-repeat;opacity:.24;pointer-events:none;z-index:0}
+body::before{content:'';position:fixed;top:-8vmin;right:-18vmin;width:min(105vmin,760px);aspect-ratio:1;background:var(--accent);-webkit-mask:url(./globe.svg) center/contain no-repeat;mask:url(./globe.svg) center/contain no-repeat;opacity:.24;pointer-events:none;z-index:0}
