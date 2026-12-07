@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#2A2016">
+  <defs>
+    <pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#2A2016" stroke-width="1.5"/></pattern>
+    <clipPath id="c"><circle cx="200" cy="200" r="180"/></clipPath>
+  </defs>
+  <circle cx="200" cy="200" r="180" stroke-width="2.5"/>
+  <circle cx="200" cy="200" r="190" stroke-width="3" stroke-dasharray="1 8"/>
+  <g clip-path="url(#c)" stroke-width="1">
+    <ellipse cx="200" cy="200" rx="60" ry="180"/><ellipse cx="200" cy="200" rx="120" ry="180"/><ellipse cx="200" cy="200" rx="170" ry="180"/>
+    <path d="M200,20V380M20,200H380M20,120Q200,150 380,120M20,160Q200,180 380,160M20,240Q200,220 380,240M20,280Q200,250 380,280"/>
+    <g fill="url(#h)" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M40,110L90,85L130,95L150,125L130,155L105,175L95,195L70,170L45,140Z"/>
+      <path d="M95,205L125,195L150,210L160,240L145,275L125,300L112,270L100,240Z"/>
+      <path d="M185,100L215,90L245,98L250,115L225,122L200,128L182,118Z"/>
+      <path d="M190,130L225,125L250,140L262,165L275,185L262,215L248,250L236,285L220,300L208,270L200,235L180,215L170,185L172,160Z"/>
+      <path d="M255,95L300,85L340,110L335,150L300,165L270,150L258,125Z"/>
+    </g>
+  </g>
+</svg>
